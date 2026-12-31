@@ -1,140 +1,49 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=F8BBD0&text=GANGAPRASAD%20BODDAWAR&fontColor=1F2937&fontSize=42&fontAlignY=40&desc=AI%20Product%20Engineer%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=60" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=EF93C4&text=GANGAPRASAD%20BODDAWAR&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=AI%20Product%20Engineer%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=60" alt="Gangaprasad Boddawar" />
-</picture>
-
-<h1>Hey there, I'm GANGAPRASAD BODDAWAR</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=700&lines=AI-first+Full-Stack+Developer;Building+SaaS%2C+RAG%2C+Automation+%26+Cloud+Tools;Turning+ideas+into+reliable+products" alt="AI-first full-stack developer" />
-
-<br />
-<br />
-
-<a href="https://github.com/MRGokulB?tab=followers">
-  <img src="https://img.shields.io/github/followers/MRGokulB?style=for-the-badge&label=Followers&color=EF93C4&labelColor=171717&logo=github&logoColor=white" alt="GitHub followers" />
+<p>
+<a href="https://www.gokulbuilds.tech/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/compact.svg">
+    <img width="100%" src="./assets/build-stack.svg" alt="Gangaprasad Boddawar · Full Stack AI Engineer. From first click to final deploy. Explore my portfolio.">
+  </picture>
 </a>
-<a href="https://github.com/MRGokulB?tab=repositories">
-  <img src="https://img.shields.io/github/stars/MRGokulB?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=Stars&color=F8BBD0&labelColor=171717&logo=github&logoColor=white" alt="GitHub stars" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=MRGokulB&style=for-the-badge&label=Profile+Views&color=FF69B4" alt="Profile views" />
+</p>
 
-</div>
+At Enclavia, I built **AI tools for bid reviews** and multilingual voice assistants. I also audited 47 Google Cloud projects and cut annual costs by **about $100,000**.
 
-<br />
+[**Portfolio**](https://www.gokulbuilds.tech/) · [**Résumé**](https://www.gokulbuilds.tech/resume.pdf) · [**LinkedIn**](https://in.linkedin.com/in/gangaprasad-boddawar) · [**Email**](mailto:boddawargokul@gmail.com)
 
-## About Me
+## Projects you can try
 
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <h3>Product-minded engineer building practical AI systems.</h3>
-      <p>I build production-focused software across <b>AI SaaS</b>, <b>cloud platforms</b>, <b>automation tools</b>, <b>RAG systems</b>, and polished full-stack dashboards.</p>
-      <p>My work blends dependable backend foundations with clear interfaces: retrieval and validation for AI features, scalable service design, and deployment workflows that teams can trust.</p>
-      <p><b>Current focus:</b> RAG and document intelligence, cloud-backed products, developer tools, and thoughtful SaaS experiences.</p>
-      <p><b>Recent work:</b> FAISS vector search, Firebase Firestore, GCP deployment utilities, Dockerized APIs, AI chat logic, and cloud storage integrations.</p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img width="220" src="./assets/profile.jpg" alt="Gangaprasad Boddawar" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/MRGokulB/js-mastery"><img width="32%" src="./assets/javascript.svg" alt="JavaScript Universe source code"></a>
+  <a href="https://github.com/MRGokulB/learn-by-doing"><img width="32%" src="./assets/tutor.svg" alt="Learn by Doing source and setup instructions"></a>
+  <a href="https://github.com/MRGokulB/dsa-universe"><img width="32%" src="./assets/algorithms.svg" alt="DSA Universe source code"></a>
+</p>
 
-<br />
+- [**JavaScript Universe**](https://hub-bay-six-16.vercel.app/) — See which variables a closure keeps alive after a function returns.
+- [**Learn by Doing**](https://github.com/MRGokulB/learn-by-doing/releases/latest) — Trace a chatbot’s wrong answer back to the passage it retrieved.
+- [**DSA Universe**](https://home-two-rust.vercel.app/) — Watch two pointers moving at different speeds find a loop in a linked list.
 
-<div align="center">
+## What I shipped at Enclavia
 
-## Tech Stack
+**Proposal review.** A slow eligibility check could time out and incorrectly reject a bid. I moved the checks to background jobs and added status polling. Teams could follow each step in React as FastAPI workers matched requirements to evidence with pgvector and generated proposals of 50+ pages.
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,nodejs,express,mongodb,postgres,prisma,firebase,gcp,docker,python,fastapi,git,github,postman&perline=9" alt="JavaScript, TypeScript, React, Vite, Tailwind, Node.js, Express, MongoDB, PostgreSQL, Prisma, Firebase, Google Cloud, Docker, Python, FastAPI, Git, GitHub, and Postman" />
+**Voice assistants.** I built assistants that answer calls in Hindi, Marathi and Gujarati. They use FAISS to find relevant passages and Redis to keep track of earlier questions.
 
-<br />
-<br />
+<details>
+<summary><strong>How I reduced cloud costs</strong></summary>
 
-<img src="https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge&logoColor=white" alt="RAG" />
-<img src="https://img.shields.io/badge/LangChain-EF93C4?style=for-the-badge&logo=langchain&logoColor=171717" alt="LangChain" />
-<img src="https://img.shields.io/badge/FAISS-F8BBD0?style=for-the-badge&logoColor=171717" alt="FAISS" />
-<img src="https://img.shields.io/badge/Cloud%20Storage-FF69B4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud storage" />
+I retired 29 idle environments and scheduled shutdowns outside working hours. One Cloud SQL instance went from $800 to $70 a month without slowing down queries.
 
-</div>
+For GPU inference, I cached Qwen model files on persistent volumes so workers could scale to zero and restart without a 12-minute cold start.
 
-<br />
+</details>
 
-<div align="center">
+## One portfolio, ten designs
 
-## GitHub Snapshot
+<p align="center">
+<a href="https://gokul-after-hours.vercel.app/"><img width="32%" src="./assets/after-hours.jpg" alt="Open After Hours, a rainy ramen shop"></a>
+<a href="https://gokul-bolt.vercel.app/"><img width="32%" src="./assets/bolt.jpg" alt="Open Bolt, a poseable 3D robot"></a>
+<a href="https://gokul-breakwater.vercel.app/"><img width="32%" src="./assets/breakwater.jpg" alt="Open Breakwater, a coastal lighthouse"></a>
+</p>
 
-<a href="https://github.com/MRGokulB">
-  <img src="https://img.shields.io/badge/GitHub-MRGokulB-171717?style=for-the-badge&logo=github&logoColor=white" alt="MRGokulB on GitHub" />
-</a>
-<a href="https://github.com/MRGokulB?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-View%20Projects-EF93C4?style=for-the-badge&logo=github&logoColor=171717" alt="View GitHub repositories" />
-</a>
-<a href="https://github.com/MRGokulB">
-  <img src="https://img.shields.io/badge/Contributions-View%20Activity-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contribution activity" />
-</a>
-
-</div>
-
-<br />
-
-## What I Build
-
-<div align="center">
-
-| AI systems | Cloud products | Full-stack applications |
-| :---: | :---: | :---: |
-| RAG, vector search, chatbots, hallucination checks | GCP, Firebase, storage APIs, deployment pipelines | React, Node.js, Express, dashboards, SaaS workflows |
-
-</div>
-
-<br />
-
-<div align="center">
-
-## Contribution Snake
-
-<!-- Generated by .github/workflows/snake.yml. The first main-branch push creates the output branch. -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRGokulB/MRGokulB/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRGokulB/MRGokulB/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/MRGokulB/MRGokulB/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
-</picture>
-
-</div>
-
-<br />
-
-<div align="center">
-
-## Connect
-
-<a href="https://github.com/MRGokulB">
-  <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/gangaprasad-boddawar-743357281/">
-  <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:boddawargokul@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-<br />
-<br />
-
-<sub>Open to thoughtful collaborations around AI products, SaaS platforms, automation, and clean developer-first tools.</sub>
-
-</div>
-
-<br />
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=F8BBD0" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=EF93C4" alt="Pink waving footer" />
-</picture>
-
-</div>
+Turn up the rain at a ramen counter, pose a robot or light the beacon on a cliff. [**Explore all ten designs →**](https://www.gokulbuilds.tech/wall)
